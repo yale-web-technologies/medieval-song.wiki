@@ -2,7 +2,7 @@
 
 This is the initial page you see when you access https://medievalsong.yale.edu :
 <kbd>
-<img width="600" alt="home" src="https://user-images.githubusercontent.com/86015/37226282-6ed5e814-23a7-11e8-99db-bfd94db1b353.png">
+<img width="600" alt="home" src="https://user-images.githubusercontent.com/86015/37226817-2e0305f4-23a9-11e8-9b54-028525de35e6.png">
 </kbd>
 
 
