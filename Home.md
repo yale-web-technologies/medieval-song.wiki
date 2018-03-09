@@ -1,1 +1,2 @@
-Welcome to the medieval-song wiki!
+[[User Guide|User Guide]]
+
