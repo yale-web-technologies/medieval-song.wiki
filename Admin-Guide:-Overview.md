@@ -3,6 +3,7 @@ Admin pages are used to add/change/delete the data behind the application. You m
 * [[Admin Home Page|Admin Guide: Admin Home Page]]
 * [[Index Pages|Admin Guide: Index Pages]]
 * [[Forms for New/Edit|Admin Guide: Forms for New and Edit]]
+* [[Annotations|Admin Guide: Annotations]]
 
 As you can see in the screenshot below, clicking on "Admin" on any page takes you to the [[admin home page|Admin Guide: Admin Home Page]]. If you haven't logged in, you'll see the login page first, where you should log in via CAS.
 
