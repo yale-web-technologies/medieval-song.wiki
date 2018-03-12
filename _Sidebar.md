@@ -14,7 +14,7 @@
 
 * [[Overview|Admin Guide: Overview]]
 * [[Admin Home Page|Admin Guide: Admin Home]]
-* [[Manuscripts|Admin Guide: Manuscripts]]
+* [[Index Pages|Admin Guide: Index Pages]]
 * [[Song Instances|Admin Guide: Song Instances]]
 * [[Songs|Admin Guide: Songs]]
 * [[Authors|Admin Guide: Authors]]
