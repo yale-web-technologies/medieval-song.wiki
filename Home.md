@@ -1,3 +1,3 @@
-* [[User Guide|User Guide]]
-* [[Admin Guide|Admin Guide]]
+* [[User Guide|User Guide: Overview]]
+* [[Admin Guide|Admin Guide: Overview]]
 
