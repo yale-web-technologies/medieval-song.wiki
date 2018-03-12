@@ -1,5 +1,8 @@
-### [[User Guide|User Guide]]
+### [[Wiki Home|Home]]
 
+### User Guide
+
+* [[Overview|User Guide: Overview]]
 * [[Home Page|User Guide: Home Page]]
 * [[Browse|User Guide: Browse]]
 * [[Search|User Guide: Search]]
@@ -7,9 +10,10 @@
 * [[Song Instance Page|User Guide: Song Instance Page]]
 * [[Song Page|User Guide: Song Page]]
 
-### [[Admin Guide|Admin Guide]]
+### Admin Guide
 
-* [[Admin Home|Admin Guide: Admin Home]]
+* [[Overview|Admin Guide: Overview]]
+* [[Admin Home Page|Admin Guide: Admin Home]]
 * [[Manuscripts|Admin Guide: Manuscripts]]
 * [[Song Instances|Admin Guide: Song Instances]]
 * [[Songs|Admin Guide: Songs]]
