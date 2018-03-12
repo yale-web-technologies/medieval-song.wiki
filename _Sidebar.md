@@ -13,7 +13,7 @@
 ### Admin Guide
 
 * [[Overview|Admin Guide: Overview]]
-* [[Admin Home Page|Admin Guide: Admin Home]]
+* [[Admin Home Page|Admin Guide: Admin Home Page]]
 * [[Index Pages|Admin Guide: Index Pages]]
 * [[Forms for New/Edit|Admin Guide: Forms for New/Edit]]
 * [[Annotations|Admin Guide: Annotations]]
