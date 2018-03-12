@@ -15,6 +15,6 @@
 * [[Overview|Admin Guide: Overview]]
 * [[Admin Home Page|Admin Guide: Admin Home Page]]
 * [[Index Pages|Admin Guide: Index Pages]]
-* [[Forms for New/Edit|Admin Guide: Forms for New/Edit]]
+* [[Forms for New/Edit|Admin Guide: Forms for New and Edit]]
 * [[Annotations|Admin Guide: Annotations]]
 * [[Users|Admin Guide: Users]]
